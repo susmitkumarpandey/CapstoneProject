@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [CalculatorAppSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="CalculatorAppTest(failed)">
+    <classes>
+      <class name="realDevice.CalculatorAppTest">
+        <methods>
+          <include name="calculatorAdditionTest"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- realDevice.CalculatorAppTest -->
+    </classes>
+  </test> <!-- CalculatorAppTest(failed) -->
+</suite> <!-- Failed suite [CalculatorAppSuite] -->

@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="OrangeHRM WebApp Suite" parallel="tests">
+    <test name="Android Web Test">
+        <classes>
+            <class name="testcases.WebAppAndroidTest"/>
+        </classes>
+    </test>
+
+    <test name="iOS Web Test">
+        <classes>
+            <class name="testcases.WebAppIOSTest"/>
+        </classes>
+    </test>
+</suite>

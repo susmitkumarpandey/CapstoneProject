@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [OrangeHRM WebApp Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="tests" name="Android Web Test(failed)">
+    <classes>
+      <class name="testcases.WebAppAndroidTest">
+        <methods>
+          <include name="testOrangeHRMLogin_Android"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- testcases.WebAppAndroidTest -->
+    </classes>
+  </test> <!-- Android Web Test(failed) -->
+</suite> <!-- Failed suite [OrangeHRM WebApp Suite] -->
