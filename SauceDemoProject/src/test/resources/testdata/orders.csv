@@ -1,0 +1,3 @@
+TestCaseID,Browser,Username,Item1,Item2,CheckoutFirstName,CheckoutLastName,ZipCode
+TC001,chrome,standard_user,Sauce Labs Backpack,Sauce Labs Bike Light,John,Doe,411001
+TC002,edge,visual_user,Sauce Labs Fleece Jacket,Sauce Labs Bolt T-Shirt,Alice,Brown,560001

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-28T11:13:34 IST" name="Default suite" finished-at="2025-10-28T11:13:58 IST" duration-ms="24193">
+    <groups>
+    </groups>
+    <test started-at="2025-10-28T11:13:34 IST" name="Default test" finished-at="2025-10-28T11:13:58 IST" duration-ms="24193">
+      <class name="tests.PlaceOrderTest">
+        <test-method signature="testPlaceOrder(java.util.Map)[pri:0, instance:tests.PlaceOrderTest@48f2bd5b]" started-at="2025-10-28T11:13:34 IST" name="testPlaceOrder" data-provider="orderData" finished-at="2025-10-28T11:13:48 IST" duration-ms="14303" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Item1=Sauce Labs Backpack, CheckoutFirstName=John, CheckoutLastName=Doe, Username=standard_user, Item2=Sauce Labs Bike Light, ZipCode=411001, TestCaseID=TC001, Browser=chrome}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPlaceOrder -->
+        <test-method signature="testPlaceOrder(java.util.Map)[pri:0, instance:tests.PlaceOrderTest@48f2bd5b]" started-at="2025-10-28T11:13:48 IST" name="testPlaceOrder" data-provider="orderData" finished-at="2025-10-28T11:13:58 IST" duration-ms="9731" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{Item1=Sauce Labs Fleece Jacket, CheckoutFirstName=Alice, CheckoutLastName=Brown, Username=visual_user, Item2=Sauce Labs Bolt T-Shirt, ZipCode=560001, TestCaseID=TC002, Browser=edge}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPlaceOrder -->
+      </class> <!-- tests.PlaceOrderTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

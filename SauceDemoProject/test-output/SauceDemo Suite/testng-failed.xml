@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" parallel="methods" name="Failed suite [SauceDemo Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="3" parallel="methods" name="OrdersTest(failed)">
+    <classes>
+      <class name="tests.PlaceOrderTest">
+        <methods>
+          <include name="testPlaceOrder" invocation-numbers="1"/>
+        </methods>
+      </class> <!-- tests.PlaceOrderTest -->
+    </classes>
+  </test> <!-- OrdersTest(failed) -->
+</suite> <!-- Failed suite [SauceDemo Suite] -->
